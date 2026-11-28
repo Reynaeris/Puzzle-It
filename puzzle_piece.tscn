@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://34x0v42s2kwi"]
+
+[ext_resource type="Script" uid="uid://cmn082vs0b7bp" path="res://puzzle_piece.gd" id="1_fgrtf"]
+
+[node name="PuzzlePiece" type="Polygon2D" unique_id=475716489]
+script = ExtResource("1_fgrtf")
